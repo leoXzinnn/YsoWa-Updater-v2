@@ -1,0 +1,24 @@
+{
+  "VERSION_NAME": "3.0.0",
+  "VERSION_CODE": 30000,
+  "WEBSITE_URL": "https://ysowarevival.appwbs.workers.dev/",
+  "PRIMARY_PACKAGE": "",
+  "SECONDARY_PACKAGE": "",
+  "TERTIARY_PACKAGE": "",
+  "CHANGELOG": [
+    "YSOWA 3.0.0",
+    "Improvements and bug fixes"
+  ],
+  "CHANGELOG_I18N": {
+    "ar": ["YSOWA 3.0.0", "تحسينات وإصلاح للأخطاء"],
+    "en": ["YSOWA 3.0.0", "Improvements and bug fixes"],
+    "es": ["YSOWA 3.0.0", "Mejoras y corrección de errores"],
+    "hi": ["YSOWA 3.0.0", "सुधार और बग फ़िक्स"],
+    "in": ["YSOWA 3.0.0", "Peningkatan dan perbaikan bug"],
+    "id": ["YSOWA 3.0.0", "Peningkatan dan perbaikan bug"],
+    "it": ["YSOWA 3.0.0", "Miglioramenti e correzioni di bug"],
+    "ms": ["YSOWA 3.0.0", "Penambahbaikan dan pembetulan pepijat"],
+    "pt": ["YSOWA 3.0.0", "Melhorias e correções de bugs"],
+    "ru": ["YSOWA 3.0.0", "Улучшения и исправление ошибок"]
+  }
+}
